@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://kh-dream-main-website.vercel.app/sitemap.xml
